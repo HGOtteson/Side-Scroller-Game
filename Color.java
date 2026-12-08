@@ -1,3 +1,5 @@
+package Lab10;
+
 /**
  * Stores a colour using red, green, and blue component values.
  *

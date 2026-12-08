@@ -1,3 +1,5 @@
+package Lab10;
+
 /**
  * Represents a row and column location in a {@link Grid}.
  *

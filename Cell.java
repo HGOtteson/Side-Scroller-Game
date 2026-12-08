@@ -1,3 +1,5 @@
+package Lab10;
+
 /**
  * Stores the background colour and optional image for one cell in a grid.
  *

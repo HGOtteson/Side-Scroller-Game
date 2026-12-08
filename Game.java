@@ -1,3 +1,5 @@
+package Lab10;
+
 
 
 /**
@@ -169,7 +171,7 @@ public class Game //comment
      * Updates the window title with the game's title and current score.
      */
     public void updateTitle(){
-        grid.setTitle("Your score is " + getScore());
+        grid.setTitle("Totally Project Zomboid: Your score is " + getScore());
     }
 
     /**
